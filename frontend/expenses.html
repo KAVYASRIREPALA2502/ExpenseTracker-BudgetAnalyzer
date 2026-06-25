@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expense List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Expense List</h1>
+    <input
+    type="text"
+    id="searchBox"
+    placeholder="Search Expense Name">
+    <select id="filterCategory">
+
+    <option value="All">
+        All Categories
+    </option>
+
+    <option value="Food">
+        Food
+    </option>
+
+    <option value="Travel">
+        Travel
+    </option>
+
+    <option value="Shopping">
+        Shopping
+    </option>
+
+    <option value="Bills">
+        Bills
+    </option>
+
+    <option value="Other">
+        Other
+    </option>
+
+    </select>
+    <label>From:</label>
+    <input type="date" id="fromDate">
+
+    <label>To:</label>
+    <input type="date" id="toDate">
+
+    <button id="filterDateBtn">
+    Filter Date
+    </button>
+    <button onclick="clearExpenses()">
+    Clear All Expenses
+    </button>
+    <table id="expenseTable">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Amount</th>
+                <th>Date</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
